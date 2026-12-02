@@ -1,0 +1,37 @@
+{
+  "project": "LEGAL SOURCE & REFERENCE VERIFICATION",
+  "version": "1.0-draft",
+  "canonical_language": "Bahasa Indonesia",
+  "folders": {
+    "knowledge": [
+      "01_SOURCE_HIERARCHY_AND_DISCOVERY.md",
+      "02_INDONESIAN_LEGAL_SOURCES.md",
+      "03_INDONESIAN_ACADEMIC_SOURCES.md",
+      "04_INTERNATIONAL_INDEXES_AND_DIRECTORIES.md",
+      "05_DOI_AND_BIBLIOGRAPHIC_METADATA.md",
+      "06_CONTENT_APPRAISAL_AND_RELEVANCE.md",
+      "07_INSTITUTIONAL_GOVERNMENT_AND_PKM_SOURCES.md",
+      "08_RIS_ZOTERO_EXPORT.md",
+      "09_PROJECT_BASED_REFERENCE_MANAGEMENT.md",
+      "10_EVIDENCE_ETHICS_AND_QUALITY_ASSURANCE.md"
+    ],
+    "sop": [
+      "01_CONVERSATION_WORKFLOW.md"
+    ],
+    "templates": [
+      "01_VERIFICATION_TABLE.md",
+      "02_REFERENCE_REGISTER.md",
+      "03_RIS_EXAMPLE_AND_RULES.md"
+    ],
+    "tests": [
+      "01_ACCEPTANCE_TESTS.md"
+    ]
+  },
+  "root_files": [
+    "01_PROJECT_INSTRUCTIONS.md",
+    "02_INSTALLATION_AND_USE.md",
+    "README_START_HERE.md",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md"
+  ]
+}
